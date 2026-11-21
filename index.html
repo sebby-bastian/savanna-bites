@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Metadata -->
+    <title>Savanna Bites | Delicious Food, Delivered Fresh</title>
+
+    <meta name="description"
+    content="Discover delicious meals at Savanna Bites. Explore our menu, order your favourite food and enjoy convenient online ordering.">
+
+    <meta name="keywords"
+    content="Savanna Bites, restaurant, food ordering, delicious meals">
+
+    <meta name="author" content="Savanna Bites">
+
+    <meta name="theme-color" content="#ea580c">
+
+    <meta property="og:title" content="Savanna Bites Restaurant">
+
+    <meta property="og:description"
+    content="Delicious meals, fresh ingredients and convenient online ordering.">
+
+    <meta property="og:type" content="website">
+
+
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link href="./dist/output.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-white text-gray-800">
+
+    
+    <!-- NAVIGATION BAR -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+
+       <nav class="container mx-auto px-4 lg:px-6 py-5 flex justify-between items-center">
+
+            <!-- LOGO -->
+            <a href="#home" class="text-xl md:text-2xl font-extrabold text-orange-600">
+                Savanna<span class="text-gray-900">Bites.</span>
+            </a>
+
+            <!-- DESKTOP MENU -->
+            <ul class="hidden lg:flex items-center gap-6 font-medium text-gray-700">
+
+                <li><a href="#home" class="hover:text-orange-600 transition">Home</a></li>
+
+                <li><a href="#about" class="hover:text-orange-600 transition">About</a></li>
+
+                <li><a href="#menu" class="hover:text-orange-600 transition">Our Menu</a></li>
+
+                <li><a href="#location" class="hover:text-orange-600 transition">Location</a></li>
+
+                <li><a href="#contact" class="hover:text-orange-600 transition">Contact</a></li>
+
+            </ul>
+
+            <!-- DESKTOP ACTIONS -->
+            <div class="hidden lg:flex items-center gap-5">
+
+                <a href="#cart" class="hover:text-orange-500">
+                    🛒 Cart (<span id="cart-count">0</span>)
+                </a>
+
+                <a href="#menu"
+                    class="bg-orange-600 text-white px-6 py-3 rounded-full hover:bg-orange-700 transition">
+                    Order Now →
+                </a>
+
+            </div>
+
+            <!-- MOBILE & TABLET ACTIONS -->
+            <div class="flex lg:hidden items-center gap-4">
+
+                <a href="#cart" class="hover:text-orange-500">
+                    🛒 <span id="cart-count-mobile">0</span>
+                </a>
+
+                <button id="menu-btn" class="text-3xl text-gray-800">
+                    ☰
+                </button>
+
+            </div>
+
+        </nav>
+
+        <!-- MOBILE MENU -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-6 pb-6">
+
+            <ul class="space-y-4 font-medium">
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#location">Location</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home"
+        class="relative min-h-[650px] flex items-center bg-cover bg-center"
+        style="background-image: url('images/hero.jpg');">
+
+        <!-- DARK OVERLAY -->
+        <div class="absolute inset-0 bg-black/60"></div>
+
+        <!-- HERO CONTENT -->
+        <div class="container mx-auto px-6 relative z-10">
+
+            <div class="max-w-2xl text-white">
+
+                <span class="text-orange-400 font-semibold uppercase tracking-widest">
+                    Welcome to Savanna Bites
+                </span>
+
+                <h1 class="text-5xl md:text-7xl font-extrabold mt-5 mb-6 leading-tight">
+
+                    Taste the
+                    <span class="text-orange-500">Difference.</span>
+
+                </h1>
+
+                <p class="text-lg text-gray-200 leading-relaxed mb-8">
+
+                    Discover delicious meals prepared with fresh ingredients.
+                    From traditional favourites to modern delicacies,
+                    every bite tells a story.
+
+                </p>
+
+                <!-- BUTTONS -->
+                <div class="flex flex-wrap gap-4">
+
+                    <a href="#menu"
+                        class="bg-orange-600 hover:bg-orange-700 px-8 py-4 rounded-lg font-bold transition">
+
+                        Explore Our Menu →
+
+                    </a>
+
+                    <a href="#contact"
+                        class="border border-white hover:bg-white hover:text-black px-8 py-4 rounded-lg font-bold transition">
+
+                        Contact Us
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+
+                <!-- About Image -->
+                <div>
+                    <img
+                        src="images/about.jpg"
+                        alt="Savanna Bites restaurant food"
+                        class="w-full h-96 object-cover rounded-xl shadow-lg"
+                        loading="lazy"
+                    >
+                </div>
+
+                <!-- About Content -->
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">
+                        About Savanna Bites
+                    </h2>
+
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        At Savanna Bites, we bring you delicious meals
+                        inspired by authentic Kenyan flavours and
+                        international cuisine.
+                    </p>
+
+                    <p class="text-gray-600 leading-relaxed">
+                        Our mission is to serve fresh, quality food
+                        while creating memorable dining experiences.
+                    </p>
+
+                    <a href="#menu"
+                    class="inline-block mt-6 bg-orange-600 text-white
+                    px-6 py-3 rounded-lg hover:bg-orange-700">
+                        Explore Our Menu
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+        <!-- MENU SECTION -->
+    <section id="menu" class="py-20 bg-gray-50">
+
+        <div class="container mx-auto px-6">
+
+            <!-- Section Heading -->
+            <div class="text-center mb-14">
+
+                <span class="text-orange-600 font-bold uppercase tracking-widest">
+                    Discover Our Menu
+                </span>
+
+                <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 mt-4">
+                    Our Delicious Meals
+                </h2>
+
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+                    Explore our selection of freshly prepared meals,
+                    made to give you an unforgettable dining experience.
+                </p>
+
+            </div>
+
+
+            <!-- Food Cards--> 
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+
+
+                <!-- Food 1 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden
+                    hover:shadow-2xl hover:-translate-y-2
+                    transition duration-300">
+
+                    <!-- Food Image -->
+                    <img
+                        src="images/food1.jpg"
+                        alt="Grilled Chicken"
+                        class="w-full h-56 object-cover"
+                        loading="lazy"
+                    >
+
+                    <!-- Food Details -->
+                    <div class="p-6">
+
+                        <h3 class="text-xl font-bold mb-2">
+                            Grilled Chicken
+                        </h3>
+
+                        <p class="text-gray-500 mb-4">
+                            Delicious, juicy grilled chicken served with fresh sides.
+                        </p>
+
+                        <div class="flex justify-between items-center">
+
+                            <span class="text-orange-600 font-bold text-xl">
+                                KSh 850
+                            </span>
+
+                            <button
+                                onclick="addToCart('Grilled Chicken', 850)"
+                                class="bg-orange-600 text-white px-5 py-2
+                                    rounded-lg hover:bg-orange-700
+                                    transition">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Food 2 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden
+                    hover:shadow-2xl hover:-translate-y-2
+                    transition duration-300">
+
+                    <!-- Food Image -->
+                    <img
+                        src="images/food2.jpg"
+                        alt="Grilled Chicken"
+                        class="w-full h-56 object-cover"
+                        loading="lazy"
+                    >
+
+                    <!-- Food Details -->
+                    <div class="p-6">
+
+                        <h3 class="text-xl font-bold mb-2">
+                            Classic Beef Burger
+                        </h3>
+
+                        <p class="text-gray-500 mb-4">
+                            A juicy beef burger with fresh lettuce,
+                            tomatoes, cheese and special sauce.
+                        </p>
+
+                        <div class="flex justify-between items-center">
+
+                            <span class="text-orange-600 font-bold text-xl">
+                                KSh 450
+                            </span>
+
+                            <button
+                                onclick="addToCart('Classic Beef Burger', 450)"
+                                class="bg-orange-600 text-white px-5 py-2
+                                    rounded-lg hover:bg-orange-700
+                                    transition">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Food 3 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden
+                    hover:shadow-2xl hover:-translate-y-2
+                    transition duration-300">
+
+                    <!-- Food Image -->
+                    <img
+                        src="images/food3.jpg"
+                        alt="Kenyan Beef Pilau"
+                        class="w-full h-56 object-cover"
+                        loading="lazy"
+                    >
+
+                    <!-- Food Details -->
+                    <div class="p-6">
+
+                        <h3 class="text-xl font-bold mb-2">
+                            Kenyan Beef Pilau
+                        </h3>
+
+                        <p class="text-gray-500 mb-4">
+                            Traditional Kenyan pilau cooked with aromatic
+                            spices and tender beef.
+                        </p>
+
+                        <div class="flex justify-between items-center">
+
+                            <span class="text-orange-600 font-bold text-xl">
+                                KSh 850
+                            </span>
+
+                            <button
+                                onclick="addToCart('Kenyan Beef Pilau', 850)"
+                                class="bg-orange-600 text-white px-5 py-2
+                                    rounded-lg hover:bg-orange-700
+                                    transition">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+    </section>
+
+
+  
+    <!-- Shopping Cart -->
+    <section id="cart" class="py-16 bg-gray-100">
+
+        <div class="container mx-auto px-6">
+
+            <h2 class="text-3xl font-bold mb-8 text-center">
+                Your Shopping Cart
+            </h2>
+
+            <div id="cart-items" class="space-y-4">
+                <p class="text-gray-500 text-center">
+                    Your cart is currently empty.
+                </p>
+            </div>
+
+            <div class="mt-8 text-right">
+
+                <h3 class="text-2xl font-bold">
+                    Total: KSh <span id="cart-total">0</span>
+                </h3>
+
+                 
+            </div>
+            <!-- Checkout Form -->
+            <div class="mt-10 text-center">
+                <div class="mt-10 max-w-xl mx-auto bg-white p-6 rounded-xl shadow">
+
+                    <h3 class="text-2xl font-bold mb-6">
+                        Complete Your Order
+                    </h3>
+
+                    <div class="mb-4">
+                        <label class="block mb-2">Customer Name</label>
+
+                        <input
+                            type="text"
+                            id="customer-name"
+                            placeholder="Enter your name"
+                            class="w-full border p-3 rounded-lg"
+                        >
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block mb-2">Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="customer-phone"
+                            placeholder="07XXXXXXXX"
+                            class="w-full border p-3 rounded-lg"
+                        >
+                    </div>
+
+                    <button
+                        onclick="checkout()"
+                        class="w-full bg-green-600 text-white p-3 rounded-lg hover:bg-green-700">
+
+                        Order Through WhatsApp
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOCATION SECTION 
+    <section id="location" class="py-20">
+
+        <div class="container mx-auto px-6 text-center">
+
+            <h2 class="text-3xl font-bold mb-6">
+                Find Us
+            </h2>
+
+            <p class="text-gray-600 mb-6">
+                Visit us and enjoy an unforgettable dining experience.
+            </p>
+
+             Google Maps will go here 
+
+            <p class="font-semibold">
+                Location: Your Restaurant Address
+            </p>
+
+        </div>
+
+    </section> -->
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20 bg-gray-100">
+
+        <div class="container mx-auto px-6">
+
+            <div class="text-center mb-12">
+
+                <h2 class="text-4xl font-bold mb-4">
+                    Get In Touch
+                </h2>
+
+                <p class="text-gray-600">
+                    We'd love to hear from you. Visit us or contact us today.
+                </p>
+
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10">
+
+                <!-- Contact Information -->
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+
+                    <h3 class="text-2xl font-bold mb-6">
+                        Contact Information
+                    </h3>
+
+                    <div class="space-y-6">
+
+                        <div>
+                            <h4 class="font-bold">📍 Location</h4>
+                            <p class="text-gray-600">
+                                Your restaurant address
+                            </p>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold">📞 Phone</h4>
+                            <p class="text-gray-600">
+                                +254 7XX XXX XXX
+                            </p>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold">✉️ Email</h4>
+                            <p class="text-gray-600">
+                                info@savannabites.com
+                            </p>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold">🕒 Opening Hours</h4>
+                            <p class="text-gray-600">
+                                Monday - Sunday: 8:00 AM - 10:00 PM
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Google Maps -->
+
+                <div class="id=location rounded-2xl overflow-hidden shadow-lg">
+
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d465.2074402242376!2d34.781389625866986!3d-0.6911712006536069!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2ske!4v1794219973339!5m2!1sen!2ske"
+                        width="100%"
+                        height="400"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy">
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-12">
+
+        <div class="container mx-auto px-6">
+
+            <div class="grid md:grid-cols-3 gap-10">
+
+                <!-- Brand -->
+
+                <div>
+
+                    <h2 class="text-2xl font-bold text-orange-500 mb-4">
+                        Savanna Bites
+                    </h2>
+
+                    <p class="text-gray-400">
+                        Bringing delicious flavours and unforgettable
+                        dining experiences to your table.
+                    </p>
+
+                </div>
+
+
+                <!-- Quick Links -->
+                <div class="md:col-span-2 grid grid-cols-2 gap-10">
+                <div>
+
+                    <h3 class="text-xl font-bold mb-4">
+                        Quick Links
+                    </h3>
+
+                    <ul class="space-y-3 text-gray-400">
+
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#contact">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Social Media -->
+
+                <div>
+
+                    <h3 class="text-xl font-bold mb-4">
+                        Follow Us
+                    </h3>
+
+                    <div class="space-y-3 text-gray-400">
+
+                        <p>Facebook</p>
+                        <p>Instagram</p>
+                        <p>TikTok</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="border-t border-gray-700 mt-10 pt-6 text-center">
+
+            <p class="text-gray-400">
+                © 2026 Savanna Bites. All Rights Reserved.
+            </p>
+
+        </div>
+
+        
+
+    </footer>
+
+
+    <!-- CONTACT SECTION 
+    <section id="contact" class="bg-gray-900 text-white py-16">
+
+        <div class="container mx-auto px-6 text-center">
+
+            <h2 class="text-3xl font-bold mb-6">
+                Get In Touch
+            </h2>
+
+            <p class="mb-4">
+                Call us or contact us through WhatsApp.
+            </p>
+
+            <p class="mb-6">
+                Phone: +254 700 000 000
+            </p>
+
+            <a href="#"
+                class="bg-green-600 px-6 py-3 rounded-lg hover:bg-green-700">
+
+                WhatsApp Us
+
+            </a>
+
+            <div class="flex justify-center gap-6 mt-10">
+
+                <a href="#" class="hover:text-orange-400">Instagram</a>
+
+                <a href="#" class="hover:text-orange-400">Facebook</a>
+
+                <a href="#" class="hover:text-orange-400">TikTok</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer class="bg-black text-white text-center py-6">
+
+        <p>
+            &copy; 2026 Savanna Bites. All Rights Reserved.
+        </p>
+
+    </footer>
+    -->
+    <script src="jss/script.js"></script>
+</body>
+
+</html>
